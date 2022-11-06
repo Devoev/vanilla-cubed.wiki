@@ -29,8 +29,11 @@ The smithing table gets more uses with 4 new types of diamond upgrades! The defa
   - Netherite items can't burn in fire (same as vanilla).
 - **Tool stats**
   - Netherite tools will attract items that are mined or dropped by mobs. Tools can be demagnetized by throwing them into lava and remagnetized again, by combining them with Netherite scraps in the Smithing Table.
-- **Gear stats**
+- **Armor stats**
   - Grants the wearer positive status effects (Regeneration and Strength) when on fire.
+- **Trident stats**
+  - A thrown Netherite trident attracts item entities. This also includes drops of mobs that are killed with the trident.
+
 ## Enderite
 - **Upgrade item**: Enderite Ingot
   - Enderite ore can be found in the end islands, which drop Enderite Shards. 4 Shards and 1 Iron Ingot can be crafted into an Enderite Ingot.
@@ -41,6 +44,8 @@ The smithing table gets more uses with 4 new types of diamond upgrades! The defa
 - **Armor stats**
   - Blocks incoming projectiles like Arrows.
   - Prevents Enderman aggro.
+- **Trident stats**
+  - Thrown Enderite tridents have aim assist. They try to hit the nearest mob in their way.
 
 ## Dragon Scale
 - **Upgrade item**: Infused Dragon Scales
