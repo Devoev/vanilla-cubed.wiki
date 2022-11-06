@@ -1,5 +1,3 @@
-# Smithing Table improvements
-
 The smithing table gets more uses with 4 new types of diamond upgrades! The default Netherite Upgrade also receives some changes.
 
 ## Amethyst
