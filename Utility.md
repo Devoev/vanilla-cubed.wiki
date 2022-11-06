@@ -1,0 +1,13 @@
+# Utility items and tweaks to the vanilla mechanics
+
+## Enderite Powder
+A powder that can be crafted from Enderite Shards. When used, it will freeze the player in place and teleport him to his spawn location after about 3 seconds.
+
+## Gilded Books
+Crafted from combining regular books with an Ancient Gold Ingot. Can be enchanted just like regular books, but have a way higher enchantability.
+
+## Amethyst Compass
+A compass that locates nearby structures. Has 50 uses until it's charge is used up. Can be recharged when struck by lightning.
+
+## Totem of Undying
+The totem of Undying will activate regardless if it is held in your main or off hand or not.
