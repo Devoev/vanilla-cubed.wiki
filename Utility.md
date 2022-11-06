@@ -11,3 +11,6 @@ A compass that locates nearby structures. Has 50 uses until it's charge is used 
 
 ## Totem of Undying
 The totem of Undying will activate regardless if it is held in your main or off hand or not.
+
+## Hurling Enchantment
+Hurling is an enchantment for the trident. It increases the damage of a thrown trident. Maximum level is III.
