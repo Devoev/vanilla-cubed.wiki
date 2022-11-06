@@ -1,4 +1,4 @@
-# Utility items and tweaks to the vanilla mechanics
+The mod adds various utility items and tweaks to the vanilla mechanics to improve gameplay.
 
 ## Enderite Powder
 A powder that can be crafted from Enderite Shards. When used, it will freeze the player in place and teleport him to his spawn location after about 3 seconds.
