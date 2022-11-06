@@ -3,7 +3,7 @@
 The smithing table gets more uses with 4 new types of diamond upgrades!
 
 ## Ancient Gold
-- **Upgrade Item**: Ancient Gold Ingot
+- **Upgrade item**: Ancient Gold Ingot
   - Acquired by smelting Gilded Blackstone.
 - **Gear stats**
   - Mending items repair faster.
@@ -15,9 +15,29 @@ The smithing table gets more uses with 4 new types of diamond upgrades!
   - Prevents Piglin aggro.
 
 ## Amethyst
-- **Upgrade Item**: Charged Amethyst Crystal
+- **Upgrade item**: Charged Amethyst Crystal
   - Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.
 - **Tool stats**
   - When mining blocks near ores, the tool will make a sound.
 - **Armor stats**
   - Grants the wearer positive status effects (haste, speed and night vision) when he is underground.
+
+## Enderite
+- **Upgrade item**: Enderite Ingot
+  - Enderite ore can be found in the end islands, which drop Enderite Shards. 4 Shards and 1 Iron Ingot can be crafted into an Enderite Ingot.
+- **Gear stats**
+  - Items made from Enderite have no gravity.
+- **Tool stats**
+  - Items mined with Enderite tools have no gravity.
+- **Armor stats**
+  - Blocks incoming projectiles like Arrows.
+  - Prevents Enderman aggro.
+
+## Dragon Scale
+- **Upgrade item**: Infused Dragon Scales
+  - The Ender Dragon will drop some Dragon Scales on death. Right clicking with the Dragons Breath will infuse the scales.
+- **Tool stats**
+  - Dragon Scale tools have an increased reach.
+- **Armor stats**
+  - The Chestplate can be combined with an Elytra.
+  - The player is immune to collision damage when flying with the Elytra.
