@@ -1,6 +1,14 @@
 # Smithing Table improvements
 
-The smithing table gets more uses with 4 new types of diamond upgrades!
+The smithing table gets more uses with 4 new types of diamond upgrades! The default Netherite Upgrade also receives some changes.
+
+## Amethyst
+- **Upgrade item**: Charged Amethyst Crystal
+  - Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.
+- **Tool stats**
+  - When mining blocks near ores, the tool will make a sound.
+- **Armor stats**
+  - Grants the wearer positive status effects (haste, speed and night vision) when he is underground.
 
 ## Ancient Gold
 - **Upgrade item**: Ancient Gold Ingot
@@ -14,14 +22,15 @@ The smithing table gets more uses with 4 new types of diamond upgrades!
   - Randomly applies positive status effects to the armor wearer.
   - Prevents Piglin aggro.
 
-## Amethyst
-- **Upgrade item**: Charged Amethyst Crystal
-  - Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.
+## Netherite
+- **Upgrade item**: Netherite Ingot
+  - Ancient Debris...
+- **Gear stats**
+  - Netherite items can't burn in fire (same as vanilla).
 - **Tool stats**
-  - When mining blocks near ores, the tool will make a sound.
-- **Armor stats**
-  - Grants the wearer positive status effects (haste, speed and night vision) when he is underground.
-
+  - Netherite tools will attract items that are mined or dropped by mobs. Tools can be demagnetized by throwing them into lava and remagnetized again, by combining them with Netherite scraps in the Smithing Table.
+- **Gear stats**
+  - Grants the wearer positive status effects (Regeneration and Strength) when on fire.
 ## Enderite
 - **Upgrade item**: Enderite Ingot
   - Enderite ore can be found in the end islands, which drop Enderite Shards. 4 Shards and 1 Iron Ingot can be crafted into an Enderite Ingot.
