@@ -9,6 +9,9 @@ Crafted from combining regular books with an Ancient Gold Ingot. Can be enchante
 ## Amethyst Compass
 A compass that locates nearby structures. Has 50 uses until it's charge is used up. Can be recharged when struck by lightning.
 
+## Infused Firework Rockets
+Firework rockets that are infused with chunks of dragon scales. Each rocket can be used 3 times until it looses its infusion.
+
 ## Totem of Undying
 The totem of Undying will activate regardless if it is held in your main or off hand or not.
 
