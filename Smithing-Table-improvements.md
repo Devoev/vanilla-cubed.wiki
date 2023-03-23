@@ -40,7 +40,7 @@ The smithing table gets more uses with 4 new types of diamond upgrades! The defa
 - **Tool stats**
   - Items mined with Enderite tools have no gravity.
 - **Armor stats**
-  - Blocks 50% of incoming projectiles (e.g. arrows), by letting the projectiles phase trough you.
+  - Blocks 50% of incoming projectiles (e.g. arrows), by letting the projectiles phase through you.
   - Prevents Enderman aggro.
 - **Trident stats**
   - Thrown Enderite tridents have aim assist. They try to hit the nearest mob in their way.
