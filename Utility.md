@@ -16,21 +16,21 @@ Firework rockets that are infused with chunks of dragon scales. Each rocket can 
 
 ## Reworks
 
-# Totem of Undying
+### Totem of Undying
 The totem of Undying will activate regardless if it is held in your main or off hand or not.
 
-# Craftable Tridents
+### Craftable Tridents
 Elder guardians drop an Elder Guardian Shard. Using 3 of these Shards and a Heart of the Sea, you can craft a Trident.
 
 ## Enchantments
 
-# Hurling Enchantment
+### Hurling Enchantment
 Hurling is an enchantment for the trident. It increases the damage of a thrown trident. Maximum level is III.
 
 ## Status Effects
 
-# Reach
+### [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/mob_effect/reach.png]] Reach
 Reach increases the reach distance of the player.
 
-# Nourishment
+### [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/mob_effect/nourishment.png]] Nourishment
 Nourishment passivly regenrates hunger bars, similar to regeneration.
