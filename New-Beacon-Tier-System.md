@@ -14,9 +14,9 @@ The Beacon tier system gets replaced with a new system, that gives iron, gold, e
 
 ## Emerald - Environmental
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald1.png|alt=emerald1]] Emerald 1: Disable environmental fire damage - Fire can't spread anymore and can't burn down blocks. Lightning strikes won't cause fire.    
-[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald2.png|alt=emerald2]] Emerald 2: Glowing mobs  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald2.png|alt=emerald2]] Emerald 2: Glowing mobs - All nearby mobs start glowing  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald3.png|alt=emerald3]] Emerald 3: Disable mob griefing  
-[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald4.png|alt=emerald4]] Emerald 4: Disable monster spawning  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald4.png|alt=emerald4]] Emerald 4: Disable monster spawning - No monsters can spawn in the beacons range. Not even from spawners.  
 
 ## Diamond - Combat
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond1.png|alt=diamond1]] Diamond 1: Strength + Resistance  
