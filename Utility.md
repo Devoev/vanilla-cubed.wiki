@@ -16,15 +16,15 @@ Firework rockets that are infused with chunks of dragon scales. Each rocket can 
 
 ## Reworks
 
-### Totem of Undying
+### [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/totem_of_undying.png]] Totem of Undying
 The totem of Undying will activate regardless if it is held in your main or off hand or not.
 
-### Craftable Tridents
+### [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/trident.png]] Craftable Tridents
 Elder guardians drop an Elder Guardian Shard. Using 3 of these Shards and a Heart of the Sea, you can craft a Trident.
 
 ## Enchantments
 
-### Hurling Enchantment
+### [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/enchanted_book.png]] Hurling Enchantment
 Hurling is an enchantment for the trident. It increases the damage of a thrown trident. Maximum level is III.
 
 ## Status Effects
