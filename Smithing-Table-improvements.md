@@ -35,7 +35,7 @@ Netherite items can't burn in fire (same as vanilla).
 **Tool stats**  
 Netherite tools will attract items that are mined or dropped by mobs. Tools can be demagnetized by throwing them into lava and remagnetized again, by combining them with Netherite scraps in the Smithing Table.
 
-**Armor stats**  
+[[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/netherite_chestplate.png]] **Armor stats**  
 Grants the wearer positive status effects (Regeneration and Strength) when on fire.
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/netherite_trident.png]] **Trident stats**  
