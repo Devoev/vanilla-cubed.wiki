@@ -6,7 +6,7 @@ A powder that can be crafted from Enderite Shards. When used, it will freeze the
 ## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/gilded_book.png]] Gilded Books
 Crafted from combining regular books with an Ancient Gold Ingot. Can be enchanted just like regular books, but have a way higher enchantability.
 
-## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_compass.png]] Amethyst Compass
+## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_compass_00.png]] Amethyst Compass
 A compass that locates nearby structures. Has 50 uses until it's charge is used up. Can be recharged when struck by lightning.
 
 ## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/firework_rocket_infused_3.png]] Infused Firework Rockets
