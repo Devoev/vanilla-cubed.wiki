@@ -59,10 +59,12 @@ Prevents Enderman aggro.
 Thrown Enderite tridents have aim assist. They try to hit the nearest mob in their way.
 
 ## Dragon Scale
-- **Upgrade item**: Infused Dragon Scales
-  - The Ender Dragon will drop some Dragon Scales on death. Right clicking with the Dragons Breath will infuse the scales.
-- **Tool stats**
-  - Dragon Scale tools have an increased reach.
-- **Armor stats**
-  - The Chestplate can be combined with an Elytra.
-  - The player is immune to collision damage when flying with the Elytra.
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/dragon_scale.png]] **Upgrade item**: Infused Dragon Scales  
+The Ender Dragon will drop some Dragon Scales on death. Right clicking with the Dragons Breath will infuse the scales.
+
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/dragon_scale_pickaxe.png]] **Tool stats**  
+Dragon Scale tools have an increased reach.
+
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/dragon_scale_chestplate_winged.png]] **Armor stats**  
+The Chestplate can be combined with an Elytra.  
+The player is immune to collision damage when flying with the Elytra.
