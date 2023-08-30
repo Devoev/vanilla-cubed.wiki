@@ -2,3 +2,4 @@ The Beacon tier system gets replaced with a new system, that gives iron, gold, e
 
 ## Iron - Mining/Building
 [[https://github.com/DEVOEV/vanilla-cubed/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron1.png|alt=iron1]]
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron1.png|alt=iron1]]
