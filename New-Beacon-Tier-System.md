@@ -6,8 +6,20 @@ The Beacon tier system gets replaced with a new system, that gives iron, gold, e
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron3.png|alt=iron3]] Iron 3: Reach II  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron4.png|alt=iron4]] Iron 4: Haste II  
 
-## Gold- Utility
+## Gold - Utility
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold1.png|alt=gold1]] Gold 1: Speed II  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold2.png|alt=gold2]] Gold 2: Nourishment  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold3.png|alt=gold3]] Gold 3: Increase vehicle speed  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold4.png|alt=gold4]] Gold 4: Disable armor and tool damage   
+
+## Emerald - Environmental
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald1.png|alt=emerald1]] Emerald 1: Disable environmental damage  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald2.png|alt=emerald2]] Emerald 2: Glowing mobs  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald3.png|alt=emerald3]] Emerald 3: Disable mob griefing  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald4.png|alt=emerald4]] Emerald 4: Disable monster spawning  
+
+## Diamond - Combat
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond1.png|alt=diamond1]] Diamond 1: Strength + Resistance  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond2.png|alt=diamond2]] Diamond 2: Strengthen allied mobs  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond3.png|alt=diamond3]] Diamond 3: Regenration + Health Boost  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond4.png|alt=diamond4]] Diamond 4: Increase XP drop  
