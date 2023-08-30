@@ -17,10 +17,12 @@ Acquired by smelting Gilded Blackstone.
 **Gear stats**
 Mending items repair faster.  
 Regular enchanting can generate treasure enchantments (Mending, Frost Walker...).
+
 **Tool stats**
 Randomly applies negative status effects to the target.
+
 **Armor stats**
-Randomly applies positive status effects to the armor wearer.
+Randomly applies positive status effects to the armor wearer.  
 Prevents Piglin aggro.
 
 ## Netherite
