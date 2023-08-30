@@ -1,11 +1,11 @@
 The smithing table gets more uses with 4 new types of diamond upgrades! The default Netherite Upgrade also receives some changes.
 
 ## Amethyst
-**Upgrade item**: Charged Amethyst Crystal
+**Upgrade item**: Charged Amethyst Crystal  
   - Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.
-**Tool stats**
+**Tool stats**  
   - When mining blocks near ores, the tool will make a sound.
-**Armor stats**
+**Armor stats**  
   - Grants the wearer positive status effects (haste, speed and night vision) when he is underground.
 
 ## Ancient Gold
