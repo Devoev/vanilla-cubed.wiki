@@ -1,7 +1,7 @@
 The smithing table gets more uses with 4 new types of diamond upgrades! The default Netherite Upgrade also receives some changes.
 
 ## Amethyst
-**Upgrade item**: Charged Amethyst Crystal  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_crystal.png]] **Upgrade item**: Charged Amethyst Crystal  
 Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.  
  
 **Tool stats**  
