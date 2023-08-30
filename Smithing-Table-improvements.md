@@ -11,16 +11,17 @@ When mining blocks near ores, the tool will make a sound.
 Grants the wearer positive status effects (haste, speed and night vision) when he is underground.  
 
 ## Ancient Gold
-- **Upgrade item**: Ancient Gold Ingot
-  - Acquired by smelting Gilded Blackstone.
-- **Gear stats**
-  - Mending items repair faster.
-  - Regular enchanting can generate treasure enchantments (Mending, Frost Walker...).
-- **Tool stats**
-  - Randomly applies negative status effects to the target.
-- **Armor stats**
-  - Randomly applies positive status effects to the armor wearer.
-  - Prevents Piglin aggro.
+**Upgrade item**: Ancient Gold Ingot
+Acquired by smelting Gilded Blackstone.
+
+**Gear stats**
+Mending items repair faster.  
+Regular enchanting can generate treasure enchantments (Mending, Frost Walker...).
+**Tool stats**
+Randomly applies negative status effects to the target.
+**Armor stats**
+Randomly applies positive status effects to the armor wearer.
+Prevents Piglin aggro.
 
 ## Netherite
 - **Upgrade item**: Netherite Ingot
