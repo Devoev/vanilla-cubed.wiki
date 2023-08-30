@@ -1,15 +1,17 @@
 The mod adds various utility items and tweaks to the vanilla mechanics to improve gameplay.
 
-## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/enderite_powder.png]] Enderite Powder
+## Items
+
+# [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/enderite_powder.png]] Enderite Powder
 A powder that can be crafted from Enderite Shards. When used, it will freeze the player in place and teleport him to his spawn location after about 3 seconds.
 
-## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/gilded_book.png]] Gilded Books
+# [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/gilded_book.png]] Gilded Books
 Crafted from combining regular books with an Ancient Gold Ingot. Can be enchanted just like regular books, but have a way higher enchantability.
 
-## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_compass_00.png]] Amethyst Compass
+# [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_compass_00.png]] Amethyst Compass
 A compass that locates nearby structures. Has 50 uses until it's charge is used up. Can be recharged when struck by lightning.
 
-## [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/firework_rocket_infused_3.png]] Infused Firework Rockets
+# [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/firework_rocket_infused_3.png]] Infused Firework Rockets
 Firework rockets that are infused with chunks of dragon scales. Each rocket can be used 3 times until it looses its infusion.
 
 ## Totem of Undying
