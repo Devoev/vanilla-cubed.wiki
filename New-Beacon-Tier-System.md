@@ -21,5 +21,5 @@ The Beacon tier system gets replaced with a new system, that gives iron, gold, e
 ## Diamond - Combat
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond1.png|alt=diamond1]] Diamond 1: Strength + Resistance  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond2.png|alt=diamond2]] Diamond 2: Strengthen allied mobs - Allied mobs like golems, wolfs and horses are granted with regeneration II. Additionally iron golems and wolfs get strength II.  
-[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond3.png|alt=diamond3]] Diamond 3: Regenration + Health Boost  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond3.png|alt=diamond3]] Diamond 3: Regeneration + Health Boost  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond4.png|alt=diamond4]] Diamond 4: Increase XP drop - Increases the dropped XP on a mobs death by 50%.  
