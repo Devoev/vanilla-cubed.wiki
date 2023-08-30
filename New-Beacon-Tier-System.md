@@ -9,8 +9,8 @@ The Beacon tier system gets replaced with a new system, that gives iron, gold, e
 ## Gold - Utility
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold1.png|alt=gold1]] Gold 1: Speed II  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold2.png|alt=gold2]] Gold 2: Nourishment  
-[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold3.png|alt=gold3]] Gold 3: Increase Minecart speed  
-[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold4.png|alt=gold4]] Gold 4: Disable armor and tool damage   
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold3.png|alt=gold3]] Gold 3: Increase Minecart speed - Increases the maximum speed of Minecarts by 300%  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold4.png|alt=gold4]] Gold 4: Disable armor and tool damage - No gear used by a player will take any damage  
 
 ## Emerald - Environmental
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald1.png|alt=emerald1]] Emerald 1: Disable environmental damage  
