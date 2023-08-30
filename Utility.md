@@ -11,14 +11,26 @@ Crafted from combining regular books with an Ancient Gold Ingot. Can be enchante
 ### [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_compass_00.png]] Amethyst Compass
 A compass that locates nearby structures. Has 50 uses until it's charge is used up. Can be recharged when struck by lightning.
 
-# [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/firework_rocket_infused_3.png]] Infused Firework Rockets
+### [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/firework_rocket_infused_3.png]] Infused Firework Rockets
 Firework rockets that are infused with chunks of dragon scales. Each rocket can be used 3 times until it looses its infusion.
 
-## Totem of Undying
+## Reworks
+
+# Totem of Undying
 The totem of Undying will activate regardless if it is held in your main or off hand or not.
 
-## Craftable Tridents
+# Craftable Tridents
 Elder guardians drop an Elder Guardian Shard. Using 3 of these Shards and a Heart of the Sea, you can craft a Trident.
 
-## Hurling Enchantment
+## Enchantments
+
+# Hurling Enchantment
 Hurling is an enchantment for the trident. It increases the damage of a thrown trident. Maximum level is III.
+
+## Status Effects
+
+# Reach
+Reach increases the reach distance of the player.
+
+# Nourishment
+Nourishment passivly regenrates hunger bars, similar to regeneration.
