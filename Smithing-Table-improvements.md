@@ -27,7 +27,7 @@ Prevents Piglin aggro.
 
 ## Netherite
 **Upgrade item**: Netherite Ingot  
-Ancient Debris...
+Crafted using Ancient Debris, as in the vanilla game.
 
 **Gear stats**  
 Netherite items can't burn in fire (same as vanilla).
