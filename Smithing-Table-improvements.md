@@ -26,16 +26,20 @@ Randomly applies positive status effects to the armor wearer.
 Prevents Piglin aggro.
 
 ## Netherite
-- **Upgrade item**: Netherite Ingot
-  - Ancient Debris...
-- **Gear stats**
-  - Netherite items can't burn in fire (same as vanilla).
-- **Tool stats**
-  - Netherite tools will attract items that are mined or dropped by mobs. Tools can be demagnetized by throwing them into lava and remagnetized again, by combining them with Netherite scraps in the Smithing Table.
-- **Armor stats**
-  - Grants the wearer positive status effects (Regeneration and Strength) when on fire.
-- **Trident stats**
-  - A thrown Netherite trident attracts item entities. This also includes drops of mobs that are killed with the trident.
+**Upgrade item**: Netherite Ingot  
+Ancient Debris...
+
+**Gear stats**  
+Netherite items can't burn in fire (same as vanilla).
+
+**Tool stats**  
+Netherite tools will attract items that are mined or dropped by mobs. Tools can be demagnetized by throwing them into lava and remagnetized again, by combining them with Netherite scraps in the Smithing Table.
+
+**Armor stats**  
+Grants the wearer positive status effects (Regeneration and Strength) when on fire.
+
+**Trident stats**  
+A thrown Netherite trident attracts item entities. This also includes drops of mobs that are killed with the trident.
 
 ## Enderite
 - **Upgrade item**: Enderite Ingot
