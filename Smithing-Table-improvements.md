@@ -26,13 +26,13 @@ Randomly applies positive status effects to the armor wearer.
 Prevents Piglin aggro.
 
 ## Netherite
-**Upgrade item**: Netherite Ingot  
+[[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/netherite_ingot.png]] **Upgrade item**: Netherite Ingot  
 Crafted using Ancient Debris, as in the vanilla game.
 
-**Gear stats**  
+[[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/netherite_shovel.png]] **Gear stats**  
 Netherite items can't burn in fire (same as vanilla).
 
-**Tool stats**  
+[[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/netherite_pickaxe.png]] **Tool stats**  
 Netherite tools will attract items that are mined or dropped by mobs. Tools can be demagnetized by throwing them into lava and remagnetized again, by combining them with Netherite scraps in the Smithing Table.
 
 [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/netherite_chestplate.png]] **Armor stats**  
