@@ -8,19 +8,19 @@ Instead of the regular vanilla blocks, one can also use the "upgraded" variants 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron3.png|alt=iron3]] Iron 3: Reach II  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron4.png|alt=iron4]] Iron 4: Haste II  
 
-## Gold - Utility
+## Gold - Utility [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/block/gold_block.png]] [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/block/netherite_block.png]] [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/block/ancient_gold_block.png]]  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold1.png|alt=gold1]] Gold 1: Speed II  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold2.png|alt=gold2]] Gold 2: Nourishment  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold3.png|alt=gold3]] Gold 3: Increase Minecart speed - Increases the maximum speed of Minecarts by 300%  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/gold4.png|alt=gold4]] Gold 4: Disable armor and tool damage - No gear used by a player will take any damage  
 
-## Emerald - Environmental
+## Emerald - Environmental [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/block/emerald_block.png]]
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald1.png|alt=emerald1]] Emerald 1: Disable environmental fire damage - Fire can't spread anymore and can't burn down blocks. Lightning strikes won't cause fire.    
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald2.png|alt=emerald2]] Emerald 2: Glowing mobs - All nearby mobs start glowing  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald3.png|alt=emerald3]] Emerald 3: Disable mob griefing - Currently explosions caused by monsters, enderman block pickup and dragon block damage are disabled.  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/emerald4.png|alt=emerald4]] Emerald 4: Disable monster spawning - No monsters can spawn in the beacons range. Not even from spawners.  
 
-## Diamond - Combat
+## Diamond - Combat [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/block/diamond_block.png]] [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/block/amethyst_crystal_block.png]]  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond1.png|alt=diamond1]] Diamond 1: Strength + Resistance  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond2.png|alt=diamond2]] Diamond 2: Strengthen allied mobs - Allied mobs like golems, wolfs and horses are granted with regeneration II. Additionally iron golems and wolfs get strength II.  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/diamond3.png|alt=diamond3]] Diamond 3: Regeneration + Health Boost  
