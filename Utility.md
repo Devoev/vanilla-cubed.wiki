@@ -24,7 +24,7 @@ Elder guardians drop an Elder Guardian Shard. Using 3 of these Shards and a Hear
 
 ## Enchantments
 
-### [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/enchanted_book.png]] Hurling Enchantment
+### [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/enchanted_book.png]] Hurling  
 Hurling is an enchantment for the trident. It increases the damage of a thrown trident. Maximum level is III.
 
 ## Status Effects
