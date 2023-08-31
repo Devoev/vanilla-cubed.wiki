@@ -2,8 +2,7 @@ The Beacon tier system gets replaced with a new system, that gives iron, gold, e
 
 Instead of the regular vanilla blocks, one can also use the "upgraded" variants for the beacon base. That is Enderite instead of Iron, Netherite and Ancient Gold instead of Gold and Amethyst Crystal instead of Diamond (an upgraded Emerald will be implemented in future releases). The upgraded variants provide double the range compared to the normal blocks.
 
-## Iron - Mining/Building
-[[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/block/iron_block.png]]
+## Iron - Mining/Building [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/block/iron_block.png]]
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/block/enderite_block.png]]  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron1.png|alt=iron1]] Iron 1: Night Vision  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/gui/container/beacon_icons/iron2.png|alt=iron2]] Iron 2: Jump Boost II  
