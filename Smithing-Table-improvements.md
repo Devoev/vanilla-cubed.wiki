@@ -22,7 +22,7 @@ Regular enchanting can generate treasure enchantments (Mending, Frost Walker...)
 Randomly applies negative status effects to the target.
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_chestplate.png]] **Armor stats**  
-Randomly applies positive status effects to the armor wearer.  
+Protects the wearer from harmful status effects.  
 Prevents Piglin aggro.
 
 ## Netherite
