@@ -1,1 +1,1 @@
-test
+[Vanilla Cubed on CurseForge](https://www.curseforge.com/minecraft/mc-mods/vanilla-cubed)
