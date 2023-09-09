@@ -18,7 +18,7 @@ Grants the wearer positive status effects (haste, speed and night vision) when h
 Acquired by smelting Gilded Blackstone.
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_upgrade_smithing_template.png]] **Smithing Template**: Ancient Gold Upgrade  
-Ancient Gold Smithing Templates can be found in Bastion chest with a 10% chance. Similar to Netherite Smithing Templates, the central bastion treasure chest yields one with a 100% chance. 
+Ancient Gold Smithing Templates can be found in Bastion chests with a 10% chance. Similar to Netherite Smithing Templates, the central bastion treasure chest yields the upgrade with a 100% chance. 
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_shovel.png]] **Gear stats**  
 Mending items repair faster.  
@@ -50,6 +50,9 @@ A thrown Netherite trident attracts item entities. This also includes drops of m
 ## Enderite
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/enderite_ingot.png]] **Upgrade item**: Enderite Ingot  
 Enderite ore can be found in the end islands, which drop Enderite Shards. 4 Shards and 1 Iron Ingot can be crafted into an Enderite Ingot.
+
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/enderite_upgrade_smithing_template.png]] **Smithing Template**: Enderite Upgrade  
+Enderite Smithing Templates can be found in End City chests with a 10% chance. 
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/enderite_shovel.png]] **Gear stats**  
 Items made from Enderite have no gravity.
