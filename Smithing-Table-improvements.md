@@ -17,6 +17,9 @@ Grants the wearer positive status effects (haste, speed and night vision) when h
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_ingot.png]] **Upgrade item**: Ancient Gold Ingot  
 Acquired by smelting Gilded Blackstone.
 
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_upgrade_smithing_template.png]] **Smithing Template**: Ancient Gold Upgrade  
+Ancient Gold Smithing Templates can be found in Bastion chest with a 10% chance. Similar to Netherite Smithing Templates, the central bastion treasure chest yields one with a 100% chance. 
+
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_shovel.png]] **Gear stats**  
 Mending items repair faster.  
 Regular enchanting can generate treasure enchantments (Mending, Frost Walker...).
