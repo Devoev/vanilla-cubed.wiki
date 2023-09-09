@@ -15,6 +15,8 @@ When mining blocks near ores, the tool will make a sound.
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_chestplate.png]] **Armor stats**  
 Grants the wearer positive status effects (haste, speed and night vision) when he is underground.  
 
+
+
 ### Ancient Gold
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_ingot.png]] **Upgrade item**: Ancient Gold Ingot  
 Acquired by smelting Gilded Blackstone.
