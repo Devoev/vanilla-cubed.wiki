@@ -80,5 +80,5 @@ Amethyst Smithing Templates can be found in Mineshaft and Dungeon chests with a 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_upgrade_smithing_template.png]] **Nether Smithing Template**: Ancient Gold and Netherite Upgrade  
 Ancient Gold and Netherite Smithing Templates can be found in Bastion chests with a 10% chance. The central bastion treasure chest yields the upgrade with a 100% chance. 
 
-[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/enderite_upgrade_smithing_template.png]] **End Smithing Template**: Enderite, Dragon Scale and Elytra Upgrade  
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/enderite_upgrade_smithing_template.png]] [[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/elytra_upgrade_smithing_template.png]] **End Smithing Template**: Enderite, Dragon Scale and Elytra Upgrade  
 Enderite, Dragon Scale and Elytra Smithing Templates can be found in End City chests with a 10% chance. 
