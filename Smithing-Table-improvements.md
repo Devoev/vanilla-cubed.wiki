@@ -3,6 +3,9 @@ The smithing table gets more uses with 4 new types of diamond upgrades! The defa
 ## Amethyst
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_crystal.png]] **Upgrade item**: Charged Amethyst Crystal  
 Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.  
+
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_upgrade_smithing_template.png]] **Smithing Template**: Amethyst Upgrade  
+Amethyst Smithing Templates can be found in Mineshaft and Dungeon chests with a 20% chance.  
  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_pickaxe.png]] **Tool stats**  
 When mining blocks near ores, the tool will make a sound.  
