@@ -4,10 +4,7 @@ The smithing table gets more uses with 4 new types of diamond upgrades! The defa
 
 ### Amethyst
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_crystal.png]] **Upgrade item**: Charged Amethyst Crystal  
-Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.  
-
-[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_upgrade_smithing_template.png]] **Smithing Template**: Amethyst Upgrade  
-Amethyst Smithing Templates can be found in Mineshaft and Dungeon chests with a 20% chance.  
+Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.    
  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_pickaxe.png]] **Tool stats**  
 When mining blocks near ores, the tool will make a sound.  
@@ -15,14 +12,9 @@ When mining blocks near ores, the tool will make a sound.
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_chestplate.png]] **Armor stats**  
 Grants the wearer positive status effects (haste, speed and night vision) when he is underground.  
 
-
-
 ### Ancient Gold
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_ingot.png]] **Upgrade item**: Ancient Gold Ingot  
 Acquired by smelting Gilded Blackstone.
-
-[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_upgrade_smithing_template.png]] **Smithing Template**: Ancient Gold Upgrade  
-Ancient Gold Smithing Templates can be found in Bastion chests with a 10% chance. Similar to Netherite Smithing Templates, the central bastion treasure chest yields the upgrade with a 100% chance. 
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_shovel.png]] **Gear stats**  
 Mending items repair faster.  
@@ -55,9 +47,6 @@ A thrown Netherite trident attracts item entities. This also includes drops of m
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/enderite_ingot.png]] **Upgrade item**: Enderite Ingot  
 Enderite ore can be found in the end islands, which drop Enderite Shards. 4 Shards and 1 Iron Ingot can be crafted into an Enderite Ingot.
 
-[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/enderite_upgrade_smithing_template.png]] **Smithing Template**: Enderite Upgrade  
-Enderite Smithing Templates can be found in End City chests with a 10% chance. 
-
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/enderite_shovel.png]] **Gear stats**  
 Items made from Enderite have no gravity.
 
@@ -83,4 +72,14 @@ The Chestplate can be combined with an Elytra.
 The player is immune to collision damage when flying with the Elytra.
 
 ## Smithing Templates
-todo
+
+
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_upgrade_smithing_template.png]] **Smithing Template**: Amethyst Upgrade  
+Amethyst Smithing Templates can be found in Mineshaft and Dungeon chests with a 20% chance.
+
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_upgrade_smithing_template.png]] **Smithing Template**: Ancient Gold Upgrade  
+Ancient Gold Smithing Templates can be found in Bastion chests with a 10% chance. Similar to Netherite Smithing Templates, the central bastion treasure chest yields the upgrade with a 100% chance. 
+
+
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/enderite_upgrade_smithing_template.png]] **Smithing Template**: Enderite Upgrade  
+Enderite Smithing Templates can be found in End City chests with a 10% chance. 
