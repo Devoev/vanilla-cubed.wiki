@@ -12,8 +12,8 @@ Breaks not only the mined, but also the block above.
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_chestplate.png]] **Armor stats**  
 Grants the wearer positive status effects (Haste and Night Vision) when he is underground.  
 
-[[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_trident.png]] **Trident stats**  
-A thrown Amethyst trident breaks the block it hits on impact. Blocks a high enough hardness value (e.g. Obsidian) are uneffected.
+[[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_trident.png]] **Trident stats**  
+A thrown Amethyst trident breaks the block it hits on impact. Blocks with a high enough hardness value (e.g. Obsidian) are uneffected.
 
 ### Ancient Gold
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_ingot.png]] **Upgrade item**: Ancient Gold Ingot  
