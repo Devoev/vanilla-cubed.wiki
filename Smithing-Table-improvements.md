@@ -7,7 +7,7 @@ The smithing table gets more uses with 4 new types of diamond upgrades! The defa
 Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can be charged, if the item is struck by lightning.    
  
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_pickaxe.png]] **Tool stats**  
-When mining blocks near ores, the tool will make a sound.  
+Breaks not only the mined, but also the block above.  
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_chestplate.png]] **Armor stats**  
 Grants the wearer positive status effects (Haste and Night Vision) when he is underground.  
