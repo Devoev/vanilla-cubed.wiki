@@ -10,7 +10,7 @@ Amethyst Crystals can be crafted from 4 Amethyst Shards and 1 Diamond. They can 
 When mining blocks near ores, the tool will make a sound.  
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_chestplate.png]] **Armor stats**  
-Grants the wearer positive status effects (haste, speed and night vision) when he is underground.  
+Grants the wearer positive status effects (Haste and Night Vision) when he is underground.  
 
 ### Ancient Gold
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/ancient_gold_ingot.png]] **Upgrade item**: Ancient Gold Ingot  
@@ -38,7 +38,7 @@ Netherite items can't burn in fire (same as vanilla).
 Netherite tools will attract items that are mined or dropped by mobs. Tools can be demagnetized by throwing them into lava and remagnetized again, by combining them with Netherite scraps in the Smithing Table.
 
 [[https://assets.mcasset.cloud/1.18.2/assets/minecraft/textures/item/netherite_chestplate.png]] **Armor stats**  
-Grants the wearer positive status effects (Regeneration and Strength) when on fire.
+Grants the wearer positive status effects (Strength II) when on fire.
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.19/src/main/resources/assets/vanilla_cubed/textures/item/netherite_trident.png]] **Trident stats**  
 A thrown Netherite trident attracts item entities. This also includes drops of mobs that are killed with the trident.
