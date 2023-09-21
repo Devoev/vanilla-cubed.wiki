@@ -76,7 +76,6 @@ The player is immune to collision damage when flying with the Elytra.
 
 ## Smithing Templates
 
-
 [[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/amethyst_upgrade_smithing_template.png]] **Overworld Smithing Templates**: Amethyst Upgrade  
 Amethyst Smithing Templates can be found in Mineshaft and Dungeon chests with a 20% chance.
 
@@ -85,3 +84,13 @@ Ancient Gold and Netherite Smithing Templates can be found in Bastion chests wit
 
 [[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/enderite_upgrade_smithing_template.png]] [[https://github.com/Devoev/vanilla-cubed/blob/1.20/src/main/resources/assets/vanilla_cubed/textures/item/elytra_upgrade_smithing_template.png]] **End Smithing Template**: Enderite, Dragon Scale and Elytra Upgrade  
 Enderite, Dragon Scale and Elytra Smithing Templates can be found in End City chests with a 10% chance. 
+
+## Tool Stats
+| | Attack Damage | Attack Speed | Mining Speed | Mining Level | Tool Durability | Base Armor Durability | Protection levels | Toughness | Knockback Resistance | Enchantability |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Diamond | | | | | | | | | | |
+| Netherite | | | | | | | | | | |
+| Amethyst | | | | | | | | | | |
+| Ancient Gold | | | | | | | | | | |
+| Enderite | | | | | | | | | | |
+| Dragon Scale | | | | | | | | | | |
