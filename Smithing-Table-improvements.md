@@ -86,7 +86,7 @@ Ancient Gold and Netherite Smithing Templates can be found in Bastion chests wit
 Enderite, Dragon Scale and Elytra Smithing Templates can be found in End City chests with a 10% chance. 
 
 ## Tool Stats
-| | Attack Damage | Attack Speed levels | Mining Speed | Mining Level | Tool Durability | Armor Durability levels | Protection levels | Toughness | Knockback Resistance | Enchantability |
+| | Attack Damage levels | Attack Speed levels | Mining Speed | Mining Level | Tool Durability | Armor Durability levels | Protection levels | Toughness | Knockback Resistance | Enchantability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diamond | 7 5.5 5 9 1 | 1.6 1 1.2 1 4 | 8 | 3 | 1561 | 363 528 495 429 | 3 6 8 3 | 2 | 0 | 10 |
 | Netherite | 8 6.5 6 10 2 | 1.6 1 1.2 1 4 | 9 | 4 | 2031 | 407 592 555 481 | 3 6 8 3 | 3 | 0.1 | 15 |
