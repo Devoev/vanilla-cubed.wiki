@@ -88,7 +88,7 @@ Enderite, Dragon Scale and Elytra Smithing Templates can be found in End City ch
 ## Tool Stats
 | | Attack Damage | Attack Speed | Mining Speed | Mining Level | Tool Durability | Base Armor Durability | Protection levels | Toughness | Knockback Resistance | Enchantability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Diamond | | | | | | | | | | |
+| Diamond | 3 | 0 | 8 | 3 | 1561 | 33 | 3 6 8 3 | 2 | 0 | 10 |
 | Netherite | | | | | | | | | | |
 | Amethyst | | | | | | | | | | |
 | Ancient Gold | | | | | | | | | | |
