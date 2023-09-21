@@ -91,6 +91,6 @@ Enderite, Dragon Scale and Elytra Smithing Templates can be found in End City ch
 | Diamond | 3 | 0 | 8 | 3 | 1561 | 33 | 3 6 8 3 | 2 | 0 | 10 |
 | Netherite | 4 | 0 | 9 | 4 | 2031 | 37 | 3 6 8 3 | 3 | 0.1 | 15 |
 | Amethyst | 3 | 0.4 | 11 | 4 | 1561 | 33 | 4 7 9 4 | 2 | 0 | 10 |
-| Ancient Gold | 3 | 0 | 10 | 4 | 1200 | 30 | 3 6 8 3 | 2 | 0 | 25 |
+| Ancient Gold | 3 | 0 | 10 | 4 | 1561 | 33 | 3 6 8 3 | 2 | 0 | 25 |
 | Enderite | 4 | 0 | 9 | 4 | 2031 | 37 | 3 6 8 3 | 3 | 0.1 | 15 |
 | Dragon Scale | 3 | 0 | 8 | 3 | 1561 | 33 | 3 6 8 3 | 2 | 0 | 10 |
